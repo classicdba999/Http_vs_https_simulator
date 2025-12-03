@@ -1,0 +1,5 @@
+{
+  "name": "CryptoSim: HTTP vs HTTPS",
+  "description": "An interactive educational simulation demonstrating the difference between HTTP and HTTPS data transmission, featuring an AI-powered hacker reaction system.",
+  "requestFramePermissions": []
+}
